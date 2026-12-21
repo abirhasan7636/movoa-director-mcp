@@ -1,0 +1,33 @@
+{
+  "name": "movoa-director-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node 20+ stdio MCP server, CLI, Claude Code plugin, Gemini CLI extension, and Agent Skill for Movoa AI video generation with synchronized audio.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "movoa-director-mcp": "./bin/movoa-director-mcp.mjs"
+  },
+  "exports": {
+    ".": "./src/server.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/server.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "homepage": "https://movoa.ai/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/abirhasan7636/movoa-director-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "ai-video",
+    "audio-video",
+    "movoa",
+    "claude-code",
+    "gemini-cli",
+    "agent-skill"
+  ]
+}

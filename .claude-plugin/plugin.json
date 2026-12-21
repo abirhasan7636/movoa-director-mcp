@@ -1,0 +1,25 @@
+{
+  "name": "movoa-director-mcp",
+  "version": "1.0.0",
+  "description": "Unlimited AI video generator with sound: on paid plans the tenth take of a shot costs what the first did, and your first clip is free to make right now. Local stdio MCP director + remote Streamable HTTP MCP bridge for Movoa.",
+  "author": {
+    "name": "Movoa",
+    "url": "https://movoa.ai/"
+  },
+  "homepage": "https://movoa.ai/",
+  "repository": "https://github.com/abirhasan7636/movoa-director-mcp",
+  "license": "MIT",
+  "keywords": [
+    "ai-video",
+    "audio-video",
+    "mcp",
+    "storyboard",
+    "movoa"
+  ],
+  "mcpServers": {
+    "movoa": {
+      "type": "http",
+      "url": "https://movoa.ai/api/mcp"
+    }
+  }
+}

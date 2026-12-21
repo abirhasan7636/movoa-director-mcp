@@ -1,0 +1,10 @@
+{
+  "name": "movoa-director-mcp",
+  "version": "1.0.0",
+  "description": "Unlimited AI video generator with sound: on paid plans the tenth take of a shot costs what the first did, and your first clip is free to make right now.",
+  "mcpServers": {
+    "movoa": {
+      "httpUrl": "https://movoa.ai/api/mcp"
+    }
+  }
+}
